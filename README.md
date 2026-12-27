@@ -8,15 +8,13 @@
 
 <h3 align="center">Coming to macOS and Windows</h3>
 
-You already know you should take breaks. You probably even had an app for it.
+Desk work calls for regular breaks. Most reminders get in the way instead: they interrupt calls, break concentration and offer nothing beyond a notification.
 
-It worked for a while. Then it popped up in the middle of a call. Then in the middle of a sentence. And one day your hand closed it before your eyes had read it.
-
-**DESKWELL is built for that moment.** It waits until you can actually stop, clears your screen, and leads you through a few minutes of movement. Then it gets out of your way.
+**DESKWELL plans breaks around your work.** It waits for a suitable moment, guides you through a few minutes of movement, and brings you back to what you were doing.
 
 <br>
 
-## It waits for you
+## Breaks at the right moment
 
 <p align="center">
   <picture>
@@ -25,47 +23,47 @@ It worked for a while. Then it popped up in the middle of a call. Then in the mi
   </picture>
 </p>
 
-One minute before a break, a small card shows up in the corner. Take the break now, or give yourself five more minutes.
+One minute before a break, a small card appears in the corner of the screen. Start the break right away, or move it back by five minutes.
 
-- **In a call?** The break waits until you hang up.
-- **Watching a video or presenting?** It waits for that too.
-- **In the middle of a sentence?** It lets your fingers finish.
-- **Already up getting coffee?** That was your break. The timer starts over.
+- **Calls:** the break waits until the call has ended.
+- **Videos and presentations:** the break waits for up to an hour.
+- **Typing:** the break waits for a pause, for up to three minutes.
+- **Time away:** a longer absence from the computer counts as a break, and the work timer starts over.
 
 <br>
 
-## Then it shows you what to do
+## Guided movement
 
 <p align="center">
   <img src="images/break-en.jpg" alt="The full-screen break: a handwritten message, a large countdown, and the current movement in the bottom right corner" width="100%">
 </p>
 
-No "remember to stretch!" and good luck. Your screen fades into color, and a guide takes you from one movement to the next until the break is over.
+During a break, the screen fades to a calm background with a countdown. A guide leads you from one movement to the next, matched to the length of the break.
 
 <p align="center">
   <img src="images/movements.gif" alt="Seven animated movements side by side, from an overhead reach to a chair squat" width="100%">
 </p>
 
-**45 animated movements. Nine ready-made routines.** *Neck and shoulders* for when your shoulders have crept up to your ears. *Energy* for the slump after lunch. *Quiet office* for when you would rather not do squats in front of accounting.
+**45 animated movements, nine ready-made routines.** The routines cover the neck and shoulders, back and hips, hands and wrists, eyes, and legs. *Quiet office* uses seated movements suited to shared workspaces. *Energy* is a livelier option for the afternoon.
 
-You stay in charge the whole time. End the break, add five minutes, postpone it, or press <kbd>Esc</kbd> to get your screen back. It is an invitation, never a lock screen.
+You stay in control. End, extend or postpone a break at any time, or press <kbd>Esc</kbd> to return to your screen. DESKWELL never locks your computer.
 
 <br>
 
-## Build a routine that is yours
+## Custom routines
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/editor-en-dark.png">
-    <img src="images/editor-en-light.png" alt="The routine editor: a library of movements on the left, your own order on the right" width="100%">
+    <img src="images/editor-en-light.png" alt="The routine editor: a library of movements on the left, the routine's order on the right" width="100%">
   </picture>
 </p>
 
-Pick your movements, drag them into order, and choose the pace. DESKWELL tells you whether they fit your break. Save a routine as a file and send it to a colleague who sits just as much as you do.
+Choose the movements, set their order and define the pace. The editor shows whether the routine fits the length of your break. Routines can be saved as files and shared with colleagues.
 
 <br>
 
-## Twenty seconds for your eyes
+## Eye breaks
 
 <p align="center">
   <picture>
@@ -74,11 +72,11 @@ Pick your movements, drag them into order, and choose the pace. DESKWELL tells y
   </picture>
 </p>
 
-Between breaks, a small card asks you to look at something far away. Your work stays on screen, and the card leaves by itself.
+At regular intervals between breaks, a small card suggests looking into the distance for 20 seconds. Your work stays on screen, and the card closes by itself.
 
 <br>
 
-## One window, your whole rhythm
+## Your day at a glance
 
 <p align="center">
   <picture>
@@ -87,11 +85,11 @@ Between breaks, a small card asks you to look at something far away. Your work s
   </picture>
 </p>
 
-Set how long you work and how long you rest, see your next break before it comes, and close the window. DESKWELL keeps counting in the background. It never starts by itself, either: your workday begins when you say so.
+Set the length of work sessions and breaks, preview the next break, and see a summary of the day in one window. DESKWELL then runs in the background. By default, the timer starts only when you start it.
 
 <br>
 
-## Watch the habit grow
+## Goals and statistics
 
 <p align="center">
   <picture>
@@ -100,38 +98,38 @@ Set how long you work and how long you rest, see your next break before it comes
   </picture>
 </p>
 
-Set a goal for your week and see how each day went. No points, no badges, no leaderboard. Just an honest look at how you worked and how you rested.
+Set a weekly goal and follow your work time, breaks and rest by day and by week. A review of the previous week helps you adjust the goal.
 
 <br>
 
-## Eleven looks for one screen
+## Eleven themes
 
 <p align="center">
   <img src="images/looks.png" alt="Ten color themes of the break screen" width="100%">
 </p>
 
-Ten are above. The eleventh has no background at all: it softly blurs whatever is on your screen.
+Choose from ten color themes, or use the blur theme, which softens your own desktop in the background.
 
 <br>
 
-## Your day is nobody else's business
+## Privacy
 
-Everything stays on your computer. There is no account, no server and no tracking.
+All data stays on your computer. There is no account, no server and no tracking.
 
-DESKWELL checks *whether* a microphone or camera is in use, never what is said or shown. It notices *that* you are typing, never what.
+To time your breaks, DESKWELL checks system status, such as whether a microphone or camera is in use or the keyboard is active. It does not access audio, video or anything you type.
 
 <br>
 
-## Get DESKWELL
+## Availability
 
 | | Runs on | Download |
 |---|---|---|
 | **macOS** | macOS 13 or later, Apple Silicon and Intel | Coming soon |
 | **Windows** | 64-bit PCs | Coming soon |
 
-Download links will appear right here. To hear about it first, choose **Watch → Custom → Releases** at the top of this page.
+Download links will be published on this page. To be notified of the release, select **Watch → Custom → Releases** at the top of the page.
 
-Have a question, or a break reminder story of your own? [Open an issue](../../issues).
+For questions and feedback, please [open an issue](../../issues).
 
 <br>
 

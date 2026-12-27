@@ -8,15 +8,13 @@
 
 <h3 align="center">Yakında macOS ve Windows'ta</h3>
 
-Mola vermen gerektiğini zaten biliyorsun. Büyük ihtimalle bunun için bir uygulama da denedin.
+Masa başında çalışmak düzenli mola gerektirir. Çoğu hatırlatıcı ise işi aksatır: görüşmeleri böler, dikkati dağıtır ve bir bildirimden fazlasını sunmaz.
 
-Bir süre işe yaradı. Sonra bir görüşmenin ortasında çıktı. Sonra bir cümlenin ortasında. Bir gün de elin, gözün daha okumadan onu kapattı.
-
-**DESKWELL tam o an için yapıldı.** Gerçekten durabileceğin ana kadar bekler, ekranını sakinleştirir ve sana birkaç dakikalık hareket boyunca eşlik eder. Sonra da aradan çekilir.
+**DESKWELL molaları işinize göre planlar.** Uygun anı bekler, birkaç dakikalık hareket boyunca size rehberlik eder ve sizi kaldığınız yere geri getirir.
 
 <br>
 
-## Seni bekler
+## Doğru anda gelen molalar
 
 <p align="center">
   <picture>
@@ -25,47 +23,47 @@ Bir süre işe yaradı. Sonra bir görüşmenin ortasında çıktı. Sonra bir c
   </picture>
 </p>
 
-Moladan bir dakika önce köşede küçük bir kart belirir. İstersen hemen başlarsın, istersen kendine beş dakika daha verirsin.
+Moladan bir dakika önce ekranın köşesinde küçük bir kart belirir. Molayı hemen başlatabilir veya beş dakika öteleyebilirsiniz.
 
-- **Görüşmede misin?** Mola, görüşmen bitene kadar bekler.
-- **Video mu izliyorsun, sunum mu yapıyorsun?** Onu da bekler.
-- **Cümlenin ortasında mısın?** Parmaklarının durmasını bekler.
-- **Kahve almaya mı kalktın?** Molan oydu. Sayaç baştan başlar.
+- **Görüşmeler:** Mola, görüşme bitene kadar bekler.
+- **Video ve sunumlar:** Mola en fazla bir saat bekler.
+- **Yazı yazarken:** Mola, yazmaya ara vermenizi en fazla üç dakika bekler.
+- **Bilgisayardan uzakta:** Uzun süre uzak kalmanız mola sayılır ve çalışma süresi baştan başlar.
 
 <br>
 
-## Sonra ne yapacağını gösterir
+## Rehberli hareketler
 
 <p align="center">
   <img src="images/break-tr.jpg" alt="Tam ekran mola: el yazısı bir mesaj, büyük bir geri sayım ve sağ altta sıradaki hareket" width="100%">
 </p>
 
-"Esnemeyi unutma!" deyip seni yalnız bırakmaz. Ekranın yavaşça renklere bürünür ve rehber seni mola bitene kadar hareketten harekete götürür.
+Mola sırasında ekran, geri sayımın yer aldığı sakin bir arka plana yavaşça geçer. Rehber sizi, molanın süresine göre ayarlanmış hareketler boyunca yönlendirir.
 
 <p align="center">
   <img src="images/movements.gif" alt="Yan yana yedi animasyonlu hareket: yukarı uzanmadan sandalye squatına" width="100%">
 </p>
 
-**45 animasyonlu hareket. Dokuz hazır program.** Omuzların kulaklarına kadar çıktığında *Boyun ve omuz*. Öğleden sonraki uykuya karşı *Enerji*. Muhasebenin önünde squat yapmak istemediğin günler için *Sessiz ofis*.
+**45 animasyonlu hareket, dokuz hazır program.** Programlar boyun ve omuz, sırt ve kalça, el ve bilek, göz ve bacak bölgelerini kapsar. *Sessiz ofis*, ortak çalışma alanlarına uygun, oturarak yapılan hareketlerden oluşur. *Enerji* ise öğleden sonrası için daha hareketli bir seçenektir.
 
-Kontrol hep sende. Molayı bitir, beş dakika uzat, ertele ya da <kbd>Esc</kbd> ile ekranına dön. Bu bir davet, asla bir kilit ekranı değil.
+Kontrol her zaman sizdedir. Molayı dilediğiniz an bitirebilir, uzatabilir veya erteleyebilir, <kbd>Esc</kbd> tuşuyla ekranınıza dönebilirsiniz. DESKWELL bilgisayarınızı hiçbir zaman kilitlemez.
 
 <br>
 
-## Kendi programını kur
+## Size özel programlar
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/editor-tr-dark.png">
-    <img src="images/editor-tr-light.png" alt="Program düzenleyici: solda hareketler, sağda senin sıran" width="100%">
+    <img src="images/editor-tr-light.png" alt="Program düzenleyici: solda hareketler, sağda programın sırası" width="100%">
   </picture>
 </p>
 
-Hareketlerini seç, sürükleyip sırala, temposunu belirle. DESKWELL molana sığıp sığmadığını söyler. Programını dosya olarak kaydet, en az senin kadar oturan bir arkadaşına gönder.
+Hareketleri seçin, sıralayın ve tempolarını belirleyin. Düzenleyici, programın molanıza sığıp sığmadığını gösterir. Programlar dosya olarak kaydedilip çalışma arkadaşlarıyla paylaşılabilir.
 
 <br>
 
-## Gözlerin için yirmi saniye
+## Göz molaları
 
 <p align="center">
   <picture>
@@ -74,11 +72,11 @@ Hareketlerini seç, sürükleyip sırala, temposunu belirle. DESKWELL molana sı
   </picture>
 </p>
 
-Molalar arasında küçük bir kart senden uzaktaki bir şeye bakmanı ister. İşin ekranda kalır, kart kendiliğinden gider.
+Molalar arasında, düzenli aralıklarla beliren küçük bir kart 20 saniye boyunca uzağa bakmanızı önerir. Çalışmanız ekranda kalır, kart kendiliğinden kapanır.
 
 <br>
 
-## Tek pencerede bütün ritmin
+## Gününüz tek bakışta
 
 <p align="center">
   <picture>
@@ -87,11 +85,11 @@ Molalar arasında küçük bir kart senden uzaktaki bir şeye bakmanı ister. İ
   </picture>
 </p>
 
-Ne kadar çalışıp ne kadar dinleneceğini belirle, sıradaki molanı gelmeden gör, sonra pencereyi kapat. DESKWELL arka planda saymaya devam eder. Kendi kendine de başlamaz: iş günün, sen başlat deyince başlar.
+Çalışma ve mola sürelerini belirleyin, sıradaki molayı önceden görün ve günün özetini tek pencerede izleyin. DESKWELL sonrasında arka planda çalışır. Sayaç, varsayılan olarak yalnızca siz başlattığınızda işler.
 
 <br>
 
-## Alışkanlığının büyüdüğünü gör
+## Hedefler ve istatistikler
 
 <p align="center">
   <picture>
@@ -100,41 +98,41 @@ Ne kadar çalışıp ne kadar dinleneceğini belirle, sıradaki molanı gelmeden
   </picture>
 </p>
 
-Haftana bir hedef koy, günlerinin nasıl geçtiğini gör. Puan yok, rozet yok, sıralama yok. Yalnızca nasıl çalıştığına ve nasıl dinlendiğine dürüst bir bakış.
+Haftalık bir hedef belirleyin; çalışma, mola ve dinlenme sürelerinizi gün ve hafta bazında takip edin. Geçen haftanın özeti, hedefinizi güncellemenize yardımcı olur.
 
 <br>
 
-## Bir ekran, on bir görünüm
+## On bir tema
 
 <p align="center">
   <img src="images/looks.png" alt="Mola ekranının on renk teması" width="100%">
 </p>
 
-Onu yukarıda. On birincisinin arka planı yok: ekranında ne varsa onu yumuşakça bulanıklaştırır.
+On renk temasından birini seçin veya masaüstünüzü arka planda yumuşakça bulanıklaştıran temayı kullanın.
 
 <br>
 
-## Günün yalnızca seni ilgilendirir
+## Gizlilik
 
-Her şey bilgisayarında kalır. Hesap yok, sunucu yok, takip yok.
+Tüm veriler bilgisayarınızda kalır. Hesap, sunucu veya takip yoktur.
 
-DESKWELL mikrofonun veya kameranın *kullanılıp kullanılmadığına* bakar; ne konuştuğuna ya da ne gösterdiğine değil. *Yazdığını* fark eder, ne yazdığını asla.
+DESKWELL, molaları doğru ana denk getirmek için mikrofonun veya kameranın kullanımda olması, klavyenin etkin olması gibi sistem durumlarına bakar. Sese, görüntüye veya yazdıklarınıza erişmez.
 
 <br>
 
-## DESKWELL'i edin
+## İndirme
 
-| | Gereken | İndir |
+| | Gereksinim | İndirme |
 |---|---|---|
 | **macOS** | macOS 13 veya üstü, Apple Silicon ve Intel | Yakında |
 | **Windows** | 64 bit bilgisayar | Yakında |
 
-İndirme bağlantıları tam burada olacak. İlk sen duymak istersen sayfanın üstünden **Watch → Custom → Releases** seçeneğini işaretle.
+İndirme bağlantıları bu sayfada yayınlanacaktır. Sürüm yayınlandığında haberdar olmak için sayfanın üst kısmından **Watch → Custom → Releases** seçeneğini işaretleyin.
 
-Bir sorun ya da anlatacak bir mola uyarısı hikâyen mi var? [Buraya yaz](../../issues).
+Soru ve geri bildirimleriniz için [buradan bize yazabilirsiniz](../../issues).
 
 <br>
 
 ---
 
-<sub>© 2026 DESKWELL. Tüm hakları saklıdır. Bu depo uygulamayı tanıtır; kaynak kodu herkese açık değildir. Ekran görüntülerindeki veriler örnektir. DESKWELL iş gününde harekete teşvik eder, tıbbi bir ürün değildir.</sub>
+<sub>© 2026 DESKWELL. Tüm hakları saklıdır. Bu depo uygulamanın tanıtımı içindir; kaynak kodu herkese açık değildir. Ekran görüntülerinde örnek veriler kullanılmıştır. DESKWELL iş gününde hareketi teşvik eder, tıbbi bir ürün değildir.</sub>
