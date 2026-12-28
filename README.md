@@ -14,7 +14,47 @@ Desk work calls for regular breaks. Most reminders get in the way instead: they 
 
 <br>
 
-## Breaks at the right moment
+## Highlights
+
+| | |
+|---|---|
+| **Well-timed breaks** | Wait for calls, videos, presentations and typing |
+| **Guided movement** | 45 animated movements in nine ready-made routines |
+| **Custom routines** | Your own selection, order and pace, shareable as a file |
+| **Eye breaks** | 20 seconds of looking into the distance between breaks |
+| **Working hours** | A timer that follows your workday |
+| **Goals and statistics** | Weekly goal, weekly review and clear charts |
+| **Personalization** | Eleven themes, your own messages, one or several displays |
+| **Privacy** | No account, no server, no tracking |
+
+<br>
+
+## Latest updates
+
+- **Custom routines.** Build routines from the movement library, save them as files and share them with others.
+- **Eye breaks.** A small card between breaks gives your eyes a short rest without covering your work.
+
+<details>
+<summary><b>Earlier updates</b></summary>
+<br>
+
+| Area | Added |
+|---|---|
+| Break timing | Notice one minute ahead, breaks that wait for videos and typing, time away counted as a break |
+| Guided breaks | Nine routines that lead from one movement to the next, matched to the length of the break |
+| Work rhythm | Working hours, weekly goal and weekly review |
+| Movement library | Expanded to 45 animated movements for seven body areas |
+| Calls | Breaks that wait until the call has ended |
+| Statistics | Daily timeline, work and break charts, summary of the day in the main window |
+| Languages | English and Turkish |
+
+</details>
+
+<br>
+
+## Breaks
+
+### At the right moment
 
 <p align="center">
   <picture>
@@ -28,29 +68,44 @@ One minute before a break, a small card appears in the corner of the screen. Sta
 - **Calls:** the break waits until the call has ended.
 - **Videos and presentations:** the break waits for up to an hour.
 - **Typing:** the break waits for a pause, for up to three minutes.
-- **Time away:** a longer absence from the computer counts as a break, and the work timer starts over.
+- **Time away:** if the computer is left untouched for the length of a break, that counts as the break and the work timer starts over.
+
+### A calm break screen
+
+<p align="center">
+  <img src="images/break-en.jpg" alt="The full-screen break: a message, a large countdown, and the current movement in the bottom right corner" width="100%">
+</p>
+
+The screen fades to a calm background with a countdown and a short message. You stay in control: end the break, extend it by 5 or 10 minutes, postpone it by 15, or press <kbd>Esc</kbd> to return to your screen. DESKWELL never locks your computer.
+
+If you prefer not to use the full screen, breaks can run in the background and arrive as a notification.
+
+### Rest for your eyes
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/eye-en-dark.png">
+    <img src="images/eye-en-light.png" alt="A small card: Look into the distance. Pick the farthest thing you can see for 20 seconds." width="430">
+  </picture>
+</p>
+
+Every 20 minutes, or at an interval you choose, a small card suggests looking into the distance for 20 seconds. Your work stays on screen, and the card closes by itself.
 
 <br>
 
-## Guided movement
+## Movement
 
-<p align="center">
-  <img src="images/break-en.jpg" alt="The full-screen break: a handwritten message, a large countdown, and the current movement in the bottom right corner" width="100%">
-</p>
-
-During a break, the screen fades to a calm background with a countdown. A guide leads you from one movement to the next, matched to the length of the break.
+### Guided routines
 
 <p align="center">
   <img src="images/movements.gif" alt="Seven animated movements side by side, from an overhead reach to a chair squat" width="100%">
 </p>
 
-**45 animated movements, nine ready-made routines.** The routines cover the neck and shoulders, back and hips, hands and wrists, eyes, and legs. *Quiet office* uses seated movements suited to shared workspaces. *Energy* is a livelier option for the afternoon.
+During a break, a guide leads you from one movement to the next, matched to the length of the break. The nine routines cover the neck and shoulders, back and hips, hands and wrists, eyes, and legs. *Quiet office* uses seated movements suited to shared workspaces. *Energy* is a livelier option for the afternoon.
 
-You stay in control. End, extend or postpone a break at any time, or press <kbd>Esc</kbd> to return to your screen. DESKWELL never locks your computer.
+Body areas you would rather leave out can be turned off, and favorites can be shown more often.
 
-<br>
-
-## Custom routines
+### Custom routines
 
 <p align="center">
   <picture>
@@ -63,20 +118,9 @@ Choose the movements, set their order and define the pace. The editor shows whet
 
 <br>
 
-## Eye breaks
+## Your workday
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/eye-en-dark.png">
-    <img src="images/eye-en-light.png" alt="A small card: Look into the distance. Pick the farthest thing you can see for 20 seconds." width="430">
-  </picture>
-</p>
-
-At regular intervals between breaks, a small card suggests looking into the distance for 20 seconds. Your work stays on screen, and the card closes by itself.
-
-<br>
-
-## Your day at a glance
+### The day at a glance
 
 <p align="center">
   <picture>
@@ -85,11 +129,20 @@ At regular intervals between breaks, a small card suggests looking into the dist
   </picture>
 </p>
 
-Set the length of work sessions and breaks, preview the next break, and see a summary of the day in one window. DESKWELL then runs in the background. By default, the timer starts only when you start it.
+Set the length of work sessions and breaks, preview the next break, and see a summary of the day in one window. Presets such as Pomodoro (25/5) and Extended focus (90/15) are one click away. DESKWELL then runs in the background, with the remaining time in the menu bar or system tray. By default, the timer starts only when you start it.
 
-<br>
+### Working hours and goals
 
-## Goals and statistics
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/schedule-en-dark.png">
+    <img src="images/schedule-en-light.png" alt="Settings for working days, working hours, breaks per day and days per week" width="620">
+  </picture>
+</p>
+
+Define your working days and hours. DESKWELL can remind you when the day begins, or start the timer for you, and it stops at the end of the day. A goal for breaks per day and days per week keeps the rhythm visible.
+
+### Statistics
 
 <p align="center">
   <picture>
@@ -98,17 +151,28 @@ Set the length of work sessions and breaks, preview the next break, and see a su
   </picture>
 </p>
 
-Set a weekly goal and follow your work time, breaks and rest by day and by week. A review of the previous week helps you adjust the goal.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/insights-en-dark.png">
+    <img src="images/insights-en-light.png" alt="Charts: balance of work and rest, and the hours of the week with the most work" width="620">
+  </picture>
+</p>
+
+Follow work time, breaks and rest over the last 7 or 30 days. Charts show the balance between work and rest, and the hours in which you work most. A short review at the start of each week helps you adjust the goal.
 
 <br>
 
-## Eleven themes
+## Personalization
 
 <p align="center">
   <img src="images/looks.png" alt="Ten color themes of the break screen" width="100%">
 </p>
 
-Choose from ten color themes, or use the blur theme, which softens your own desktop in the background.
+- **Themes:** ten color themes, plus a blur theme that softens your own desktop in the background.
+- **Messages:** choose from the included messages or write your own.
+- **Displays:** show breaks on the primary display, a specific one, or all of them in step.
+- **Sounds:** optional cues for the start and end of a break and for the next movement.
+- **Languages:** English and Turkish.
 
 <br>
 
