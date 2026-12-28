@@ -16,7 +16,7 @@ Masa başında çalışmak düzenli mola gerektirir. Çoğu hatırlatıcı ise i
 
 ## Öne çıkanlar
 
-| | |
+| Özellik | Ne sağlar |
 |---|---|
 | **Doğru anda gelen molalar** | Görüşme, video, sunum ve yazı yazma sırasında bekler |
 | **Rehberli hareketler** | Dokuz hazır programda 45 animasyonlu hareket |

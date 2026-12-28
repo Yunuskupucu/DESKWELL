@@ -16,7 +16,7 @@ Desk work calls for regular breaks. Most reminders get in the way instead: they 
 
 ## Highlights
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Well-timed breaks** | Wait for calls, videos, presentations and typing |
 | **Guided movement** | 45 animated movements in nine ready-made routines |
